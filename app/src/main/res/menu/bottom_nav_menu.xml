@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/navigation_home"
+        android:icon="@drawable/ic_home"
+        android:title="Home" />
+    <item
+        android:id="@+id/navigation_money"
+        android:icon="@drawable/ic_money"
+        android:title="Money" />
+    <item
+        android:id="@+id/navigation_health"
+        android:icon="@drawable/ic_health"
+        android:title="Health" />
+    <item
+        android:id="@+id/navigation_time"
+        android:icon="@drawable/ic_time"
+        android:title="Time" />
+    <item
+        android:id="@+id/navigation_study"
+        android:icon="@drawable/ic_study"
+        android:title="Study" />
+    <item
+        android:id="@+id/navigation_more"
+        android:icon="@drawable/ic_more"
+        android:title="More" />
+</menu>
